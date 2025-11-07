@@ -173,7 +173,8 @@ TOON declares structure once:
 ```
 
 ## Learn More
-For a detailed explanation of why TOON matters and the performance testing methodology, check out the [full article] <link>.
+For a detailed explanation of why TOON matters and the performance testing methodology, check out the full article [Article](https://medium.com/@axithchoudhary18/the-hidden-cost-of-json-in-llm-workflows-and-how-toon-solves-it-0c09a92e9556).
 
-## Credits
-TOON is designed specifically for optimizing structured data in LLM prompts. It's not a replacement for JSON in general use, but a specialized tool for a specific problem: reducing token costs when feeding data to language models.
+## References
+1. <https://github.com/toon-format/toon>
+2. <https://github.com/xaviviro/python-toon>

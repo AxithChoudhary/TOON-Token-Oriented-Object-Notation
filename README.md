@@ -1,4 +1,6 @@
 # TOON (Token-Oriented Object Notation)
+Medium Article : [link](https://medium.com/@axithchoudhary18/the-hidden-cost-of-json-in-llm-workflows-and-how-toon-solves-it-0c09a92e9556)
+
 A Python library that optimizes JSON data for Large Language Model (LLM) prompts by reducing token usage by up to 43% for uniform, flat data structures.
 ## Why TOON?
 When working with LLMs, every token counts. Tokens directly impact:

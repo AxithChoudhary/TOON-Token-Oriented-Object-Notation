@@ -1,0 +1,67 @@
+{
+  "company": {
+    "name": "QuantumSoft",
+    "founded": 2012,
+    "departments": [
+      {
+        "name": "R&D",
+        "budget": 1250000.75,
+        "employees": [
+          {
+            "id": "E001",
+            "name": "Alice",
+            "skills": ["Python", "C++", {"AI": ["LLMs", "CV", {"Tools": ["PyTorch", "TensorRT"]}]}],
+            "projects": [
+              {"title": "VisionX", "status": "completed"},
+              {"title": "LangPilot", "status": "ongoing"}
+            ],
+            "manager": null
+          },
+          {
+            "id": "E002",
+            "name": "Bob",
+            "skills": ["Rust", "Go", {"DevOps": ["Kubernetes", {"CI/CD": ["Jenkins", "GitHub Actions"]}]}],
+            "projects": [],
+            "manager": "E001"
+          }
+        ]
+      },
+      {
+        "name": "Sales",
+        "budget": 350000.00,
+        "regions": {
+          "NA": {"lead": "E010", "quota": 200000},
+          "EU": {"lead": "E011", "quota": 150000},
+          "APAC": {"lead": "E012", "quota": 175000}
+        }
+      }
+    ],
+    "metadata": {
+      "fiscal_year": 2025,
+      "is_profitable": true,
+      "notes": [
+        "Expanding R&D in quantum computing",
+        {"pending_audits": ["Q1", "Q2"]},
+        [{"deep_test": {"key1": [{"inner_key": "deep_value"}]}}]
+      ]
+    }
+  },
+  "simulation": {
+    "id": "SIM-9283",
+    "settings": {
+      "dimensions": {"x": 100, "y": 200, "z": {"layers": [1, 2, 3, {"sub_layers": ["a", "b", {"c": null}]}]}},
+      "parameters": [
+        {"alpha": 0.1, "beta": 0.9},
+        {"alpha": [0.1, 0.2, {"nested": [1, 2, {"too_deep": {"level": {"final": "end"}}}]}]}
+      ]
+    },
+    "output": {
+      "summary": "Nested structure to break TOON",
+      "raw_data": [
+        {"key": "val1"},
+        {"key": ["val2", {"inner": "val3"}]},
+        {"weird_mixed": [null, false, 123, "text", {"map": [1, 2, {"x": "y"}]}]}
+      ]
+    }
+  }
+}
